@@ -615,6 +615,44 @@ footer {
         rotate: -110deg;
     }
 
+    /* extra bloemen tussen de bovenstaande, ook aan de randen */
+    .flower7 {
+        top: 8%;
+        right: -14vw;
+        rotate: 30deg;
+    }
+
+    .flower8 {
+        top: 25%;
+        left: -11vw;
+        rotate: -60deg;
+    }
+
+    .flower9 {
+        top: 42%;
+        right: -13vw;
+        rotate: 150deg;
+    }
+
+    .flower10 {
+        top: 59%;
+        left: -14vw;
+        rotate: 200deg;
+        transform: rotateY(180deg);
+    }
+
+    .flower11 {
+        top: 76%;
+        right: -9vw;
+        rotate: -20deg;
+    }
+
+    .flower12 {
+        top: 84%;
+        left: -10vw;
+        rotate: 90deg;
+    }
+
     @media (max-width: 60rem) {
         display: none;
     }
@@ -796,6 +834,22 @@ section.over-ons .hero-info {
 :focus-visible {
     outline: 2px solid var(--accent-color-one);
     outline-offset: 3px;
+}
+
+/* touchschermen: dunnere, rustigere focusrand en geen grijze tik-flits */
+@media (pointer: coarse) {
+    :focus-visible {
+        outline-width: 1px;
+        outline-offset: 2px;
+    }
+
+    a,
+    button,
+    summary,
+    label,
+    img {
+        -webkit-tap-highlight-color: transparent;
+    }
 }
 
 nav a:focus-visible {
