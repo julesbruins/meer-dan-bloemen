@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://meerdanbloemen.com/sitemap.xml

@@ -5,36 +5,80 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Meer dan Bloemen - Ugchelen</title>
+    <meta name="description" content="Bloemist in Ugchelen voor rouwwerk, trouwwerk en bloemenabonnementen. Elke donderdag t/m zaterdag op onze vaste standplaats. Voor elke gelegenheid het passende boeket.">
+    <link rel="canonical" href="https://meerdanbloemen.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:site_name" content="Meer dan Bloemen">
+    <meta property="og:title" content="Meer dan Bloemen - Ugchelen">
+    <meta property="og:description" content="Bloemist in Ugchelen voor rouwwerk, trouwwerk en bloemenabonnementen. Elke donderdag t/m zaterdag op onze vaste standplaats. Voor elke gelegenheid het passende boeket.">
+    <meta property="og:url" content="https://meerdanbloemen.com/">
+    <meta property="og:image" content="https://meerdanbloemen.com/assets/images/personeel/DSC04627.avif">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="/assets/images/logo-bloemen-vinger.png">
 
+    <link rel="preload" href="/assets/fonts/Belgiano-Serif.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="stylesheet" href="stylesheet.css">
     <link rel="stylesheet" href="general.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Florist",
+        "name": "Meer dan Bloemen",
+        "url": "https://meerdanbloemen.com/",
+        "image": "https://meerdanbloemen.com/assets/images/personeel/DSC04627.avif",
+        "telephone": "+31651388993",
+        "email": "info@meerdanbloemen.com",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Ugchelseweg 50A",
+            "postalCode": "7339 BP",
+            "addressLocality": "Ugchelen",
+            "addressCountry": "NL"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Thursday", "Friday", "Saturday"],
+            "opens": "07:00",
+            "closes": "18:00"
+        },
+        "sameAs": ["https://www.instagram.com/meerdanbloemen/", "https://www.facebook.com/p/Meer-dan-Bloemen-100042176091907/"]
+    }
+    </script>
 </head>
 
 <body>
+    <a class="skip-link" href="#hoofdinhoud">Ga naar de inhoud</a>
 
     <header>
         <a href="/">
             <h1>Meer dan Bloemen</h1>
         </a>
-        <p>net even anders</p>
+        <p>Net even anders</p>
     </header>
 
     <nav>
         <ul>
-            <li><a href="#over-ons">over ons</a></li>
-            <li><a href="#ons-aanbod">ons aanbod</a></li>
-            <li><a href="#content">blik op ons werk</a></li>
-            <li><a href="#contact">contact</a></li>
+            <li><a href="#over-ons">Over ons</a></li>
+            <li class="has-submenu">
+                <a href="#ons-aanbod">Ons aanbod</a>
+                <ul class="submenu">
+                    <li><a href="/rouwwerk/">Rouwarrangementen</a></li>
+                    <li><a href="/trouwwerk/">Trouwarrangementen</a></li>
+                    <li><a href="/abonnementen/">Bloemenabonnementen</a></li>
+                </ul>
+            </li>
+            <li><a href="#content">Blik op ons werk</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
-    <section class="over-ons" id="over-ons">
+    <section class="over-ons" id="hoofdinhoud" tabindex="-1">
         <div class="photo-selector">
-            <img src="assets/images/personeel/DSC04627.avif" id="foto-1" alt="Berry (mederwerker)">
-            <img src="assets/images/personeel/DSC04461.avif" id="foto-2" alt="Nathalie (medewerker)">
-            <img src="assets/images/personeel/DSC04607.avif" id="foto-3" alt="standplaats Ugchelen">
-            <img src="assets/images/personeel/DSC04425.avif" id="foto-4" alt="Wilma (eigenaar)">
+            <img fetchpriority="high" src="assets/images/personeel/DSC04627.avif" id="foto-1" alt="Berry op de standplaats, met een witte hortensia in de hand">
+            <img src="assets/images/personeel/DSC04461.avif" id="foto-2" alt="Nathalie met een groot boeket in warme kleuren">
+            <img src="assets/images/personeel/DSC04607.avif" id="foto-3" alt="De standplaats in Ugchelen in het avondlicht, met een paarse tent">
+            <img src="assets/images/personeel/DSC04425.avif" id="foto-4" alt="Wilma met een boeket in blauw en paars">
 
             <form>
                 <label aria-label="Berry (medewerker)">
@@ -56,6 +100,19 @@
             </form>
         </div>
 
+        <aside class="hero-info">
+            <p class="open-status" id="open-status">Geopend do t/m za</p>
+
+            <h2>Net even anders</h2>
+
+            <p>Elke week zijn wij te vinden op onze standplaats in het hart van Ugchelen. Geopend van donderdag tot en met zaterdag. Voor elke gelegenheid het passende boeket.</p>
+
+            <a class="knop" href="#contact">Neem contact op</a>
+        </aside>
+    </section>
+
+    
+    <section class="over-ons-tekst" id="over-ons">
         <h2>Over ons</h2>
         <p>Meer dan Bloemen bestaat sinds 2016 en is gevestigd in het hart van Ugchelen. Bij ons vind je het hele jaar
             door iets moois, want elk seizoen brengt zijn eigen kleuren, geuren en bloemensoorten met zich mee. Van rouw
@@ -63,84 +120,152 @@
             met zaterdag</span> vind je ons op onze vaste standplaats in het centrum van Ugchelen, waar we met liefde en
             aandacht de mooiste boeketten samenstellen. Onze bloemen kopen we zelf in, met oog voor kwaliteit en liefde
             voor het vak. Zo weten we precies wat we aanbieden en kunnen we de mooiste bloemen selecteren die passen bij
-            elk seizoen. Elk boeket wordt met zorg, gevoel en een vleugje creativiteit samengesteld</p>
+            elk seizoen. Elk boeket wordt met zorg, gevoel en een vleugje creativiteit samengesteld.</p>
     </section>
 
     <div class="image-container">
-        <img src="assets/images/personeel/DSC04372.avif" alt="Wilma (eigenaar) mengt een boeket" />
-        <img src="assets/images/personeel/DSC04481.avif" alt="Nathalie (mederwerker) pakt een boeket in" />
-        <img src="assets/images/personeel/DJI_0560-HDR.avif" alt="Standplaats in Ugchelen">
-        <img src="assets/images/personeel/DSC04397.avif" alt="Bos hortensia bloemen" />
-        <img src="assets/images/personeel/DSC04623.avif" alt="Berry (mederwerker)" />
+        <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04372.avif" alt="Wilma mengt een boeket aan haar werktafel" />
+        <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04481.avif" alt="Nathalie pakt een rood-oranje boeket in" />
+        <img loading="lazy" decoding="async" src="assets/images/personeel/DJI_0560-HDR.avif" alt="Luchtfoto van Ugchelen met de standplaats langs de weg">
+        <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04397.avif" alt="Een medewerker met een groot boeket hortensia's op de werkplaats" />
+        <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04623.avif" alt="Berry onder het gestreepte zonnescherm van de standplaats" />
     </div>
-    
+
     <section class="ons-aanbod" id="ons-aanbod">
         <h2>Ons aanbod</h2>
-        <p>Meer dan Bloemen bestaat sinds 2016 en is gevestigd in het hart van Ugchelen. Elk seizoen brengt zijn eigen
-            kleuren en geuren, en bij ons vind je het hele jaar door iets moois. Van rouw tot trouw, en van klein gebaar
-            tot groot bloemwerk – wij staan graag voor je klaar. Elke donderdag tot en met zaterdag vind je ons op onze
-            vaste standplaats, waar we met liefde en aandacht de mooiste boeketten samenstellen. Onze bloemen kopen we
-            zelf in, zodat we altijd verse, kwaliteitsvolle bloemen kunnen selecteren. Elk boeket wordt met zorg, gevoel
-            en een vleugje creativiteit samengesteld.</p>
+        <p>Elk seizoen brengt zijn eigen kleuren en geuren, en bij ons vind je het hele jaar door iets moois.</p>
 
-        <details>
-            <summary>rouwarrangementen</summary>
-            <p>Bij Meer dan Bloemen helpen we je graag om met zorg en aandacht een passend rouwarrangement samen te
-                stellen. Of het nu gaat om een subtiel handgebonden boeket, een klassiek rouwstuk of een persoonlijk
-                bloemwerk in een speciale vorm – wij maken elk stuk met liefde.</p>
-
-            <button class="open-dialog-btn">voorbeelden rouwwerk</button>
-            <dialog class="popup">
-                <div class="content-dialog">
-                    <h3>Voorbeelden rouwwerk</h3>
-                    <p>Scroll horizontaal om meer te zien!</p>
-                    <div class="scroll-dialog">
-                        <img src="assets/images/rouwwerk/blauw-wit.avif" alt="rouwstuk blauw wit" />
-                        <img src="assets/images/rouwwerk/veld-meerkleurig.avif" alt="rouwstuk veldboeket" />
-                        <img src="assets/images/rouwwerk/hart-roze-paars.avif" alt="rouwstuk hart roze paars" />
-                        <img src="assets/images/rouwwerk/wit.avif" alt="rouwstuk wit" />
-                        <img src="assets/images/rouwwerk/rood-zalm.avif" alt="rouwstuk rood zalm" />
-                        <img src="assets/images/rouwwerk/veld-oranje-paars.avif" alt="rouwstuk oranje paars" />
-                        <img src="assets/images/rouwwerk/zachte-kleuren.avif" alt="rouwstuk zachte kleuren" />
-                        <img src="assets/images/rouwwerk/wit-paars.avif" alt="rouwstuk paars wit" />
-                        <img src="assets/images/rouwwerk/rond-pioenen.avif" alt="rouwstuk rond pioenen" />
-                        <img src="assets/images/rouwwerk/felle-kleuren.avif" alt="rouwstuk felle kleuren" />
-                    </div>
-                    <button class="close-popup" href="#">sluiten</button>
+        <ul class="aanbod-lijst">
+            <li>
+                <div class="aanbod-tekst">
+                    <h3>Rouwarrangementen</h3>
+                    <p>Bij Meer dan Bloemen helpen we je graag om met zorg en aandacht een passend rouwarrangement samen te stellen. Of het nu gaat om een subtiel handgebonden boeket, een klassiek rouwstuk of een persoonlijk bloemwerk in een speciale vorm – wij maken elk stuk met liefde.</p>
+                    <a class="knop" href="/rouwwerk/">Meer over rouwwerk</a>
                 </div>
-            </dialog>
-
-        </details>
-
-        <details>
-            <summary>trouwarrangementen</summary>
-            <p>Bij Meer dan Bloemen verzorgen we alles van prachtige trouwboeketten tot bloemdecoratie voor de stoelen,
-                tafels en locaties. Samen kijken we naar kleuren, stijl en sfeer, zodat elk bloemwerk perfect de liefde
-                en sfeer van jullie dag versterken.</p>
-
-            <button class="open-dialog-btn-2">voorbeelden trouwwerk</button>
-            <dialog class="popup-2">
-                <h3>Voorbeelden trouwwerk</h3>
-                <p>Scroll horizontaal om meer te zien!</p>
-                <div class="scroll-dialog">
-                    <img src="assets/images/trouwwerk/tafel-boeket.avif" alt="Groot gekleurd hoog laat boeket" />
-                    <img src="assets/images/trouwwerk/tafeldecoratie-buiten.avif" alt="Gekleurde vaasjes over tafel verspreid" />
-                    <img src="assets/images/trouwwerk/pilaar-boeket.avif" alt="Groot boeket aan boog" />
-                    <img src="assets/images/trouwwerk/stoeldecoratie.avif" alt="Subtiele gekleurde stoeldecoratie" />
-                    <img src="assets/images/trouwwerk/koets.avif" alt="Bloemwerk op bruidskoets" />
-                    <img src="assets/images/trouwwerk/bruidsboeket.avif" alt="Bruidsboeket met rozen" />
-                    <img src="assets/images/trouwwerk/boeket-pilaar.avif" alt="Groot pastel boeket op pilaar" />
+                <img loading="lazy" decoding="async" src="assets/images/rouwwerk/veld-oranje-paars-liggend.avif" alt="Rouwstuk met veldbloemen in oranje en paars" />
+            </li>
+            <li class="afbeelding-links">
+                <div class="aanbod-tekst">
+                    <h3>Trouwarrangementen</h3>
+                    <p>Bij Meer dan Bloemen verzorgen we alles van prachtige trouwboeketten tot bloemdecoratie voor de stoelen, tafels en locaties. Samen kijken we naar kleuren, stijl en sfeer, zodat elk bloemwerk perfect de liefde en sfeer van jullie dag versterkt.</p>
+                    <a class="knop" href="/trouwwerk/">Meer over trouwwerk</a>
                 </div>
-                <button class="close-popup-2" href="#">sluiten</button>
-            </dialog>
-        </details>
+                <img loading="lazy" decoding="async" src="assets/images/trouwwerk/bruidsboeket-detail.avif" alt="Bruidsboeket met wilde veldbloemen in zachte kleuren" />
+            </li>
+            <li>
+                <div class="aanbod-tekst">
+                    <h3>Bloemenabonnementen</h3>
+                    <p>Met een bloemenabonnement van Meer dan Bloemen geniet je het hele jaar door van verse, seizoensgebonden bloemen. Of je ze nu thuis wilt, op kantoor of als verrassing voor een dierbare – wij zorgen dat er regelmatig een prachtig boeket klaarstaat, afgestemd op het seizoen en met onze persoonlijke touch.</p>
+                    <a class="knop" href="/abonnementen/">Meer over abonnementen</a>
+                </div>
+                <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04397.avif" alt="Een medewerker met een groot boeket hortensia's op de werkplaats" />
+            </li>
+        </ul>
+    </section>
 
-        <details>
-            <summary>bloemenabbonementen</summary>
-            <p>Met een bloemenabonnement van Meer dan Bloemen geniet je het hele jaar door van verse, seizoensgebonden
-                bloemen. Of het nu voor thuis is, op kantoor of als verrassing voor iemand anders – wij zorgen dat er
-                regelmatig een prachtig boeket klaarstaat, afgestemd op het seizoen en met onze persoonlijke touch.</p>
-        </details>
+    <section class="faq" id="faq">
+        <h2>Veelgestelde vragen</h2>
+
+            <details name="faq">
+                <summary>Waar vind ik jullie?</summary>
+                <p>Je vindt ons op onze vaste standplaats in het hart van Ugchelen.</p>
+                <address><a href="https://www.google.com/maps/search/?api=1&amp;query=Ugchelseweg+50A+7339BP+Ugchelen" target="_blank" rel="noopener">Ugchelseweg 50A, 7339 BP Ugchelen</a></address>
+            </details>
+
+            <details name="faq">
+                <summary>Wanneer zijn jullie geopend?</summary>
+                <p>Elke week zijn wij te vinden op onze standplaats. Geopend van donderdag tot en met zaterdag.</p>
+            </details>
+
+            <details name="faq">
+                <summary>Kan ik ook iets laten bezorgen?</summary>
+                <p>Ja, op woensdag rijden wij een bezorgronde. Hiervoor rekenen we €7,50 aan bezorgkosten. Bestellen kan door telefonisch contact met ons op te nemen via <a href="tel:+31651388993">06 51 38 89 93</a>.</p>
+            </details>
+
+            <details name="faq">
+                <summary>Kan ik een rouwarrangement laten maken?</summary>
+                <p>Ja. Kom langs op onze standplaats of neem contact met ons op. Samen werken we een passend rouwarrangement uit, van een subtiel handgebonden boeket tot een klassiek rouwstuk.</p>
+            </details>
+
+            <details name="faq">
+                <summary>Verzorgen jullie bloemwerk voor een bruiloft?</summary>
+                <p>Ja. We verzorgen van bruidsboeketten tot bloemdecoratie voor stoelen, tafels en locaties. We kijken samen naar kleuren, stijl en sfeer.</p>
+            </details>
+
+            <details name="faq">
+                <summary>Kan ik een bloemenabonnement nemen?</summary>
+                <p>Ja. Met een bloemenabonnement staat er regelmatig een vers, seizoensgebonden boeket voor je klaar, thuis, op kantoor of als verrassing voor een dierbare.</p>
+            </details>
+
+            <details name="faq">
+                <summary>Hoe neem ik contact met jullie op?</summary>
+                <p>Bel ons op <a href="tel:+31651388993">06 51 38 89 93</a> of mail naar <a href="mailto:info@meerdanbloemen.com">info@meerdanbloemen.com</a>. Je kunt ook gewoon langskomen.</p>
+            </details>
+
+        <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Waar vind ik jullie?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Je vindt ons op onze vaste standplaats in het hart van Ugchelen, aan de Ugchelseweg 50A, 7339 BP Ugchelen."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Wanneer zijn jullie geopend?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Elke week zijn wij te vinden op onze standplaats. Geopend van donderdag tot en met zaterdag."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kan ik ook iets laten bezorgen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja, op woensdag rijden wij een bezorgronde. Hiervoor rekenen we €7,50 aan bezorgkosten. Bestellen kan door telefonisch contact met ons op te nemen via 06 51 38 89 93."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kan ik een rouwarrangement laten maken?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Kom langs op onze standplaats of neem contact met ons op. Samen werken we een passend rouwarrangement uit, van een subtiel handgebonden boeket tot een klassiek rouwstuk."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Verzorgen jullie bloemwerk voor een bruiloft?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. We verzorgen van bruidsboeketten tot bloemdecoratie voor stoelen, tafels en locaties. We kijken samen naar kleuren, stijl en sfeer."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Kan ik een bloemenabonnement nemen?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ja. Met een bloemenabonnement staat er regelmatig een vers, seizoensgebonden boeket voor je klaar, thuis, op kantoor of als verrassing voor een dierbare."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Hoe neem ik contact met jullie op?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Bel ons op 06 51 38 89 93 of mail naar info@meerdanbloemen.com. Je kunt ook gewoon langskomen."
+            }
+        }
+    ]
+}
+        </script>
     </section>
 
     <section class="content" id="content">
@@ -148,64 +273,110 @@
         <p></p>
 
         <div class="photo-collage">
-            <img src="assets/images/personeel/DSC04378.avif" alt="Hortensia's op werkbank">
-            <img src="assets/images/personeel/DSC04483.avif" alt="Logo Meer dan Bloemen aan boeket">
-            <img src="assets/images/personeel/DSC04492.avif" alt="Wilma (eigenaar) & Nathalie (medewerker) op werkplaats">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04378.avif" alt="Blauwe en paarse hortensia's op de werkbank">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04483.avif" alt="Een boeket krijgt een label met het logo van Meer dan Bloemen">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04492.avif" alt="Wilma en Nathalie met boeketten op de werkplaats">
 
 
-            <img src="assets/images/personeel/DSC04549.avif" alt="Wilma (eigenaar) & Nathalie (medewerker) in koelcel">
-            <img src="assets/images/personeel/DSC04400.avif" alt="Meer dan bloemen vest met boeket">
-            <img src="assets/images/personeel/DSC04536.avif" alt="Wilma (eigenaar) met voorraad bloemen in handen">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04549.avif" alt="Wilma en Nathalie in de koelcel">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04400.avif" alt="Een medewerker in een Meer dan Bloemen-vest draagt een boeket">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04536.avif" alt="Wilma bij de bloemenvoorraad">
 
-            <img src="assets/images/personeel/DSC04619.avif" alt="Standplaats Ugchelen" />
-            <img src="assets/images/personeel/DSC04621.avif" alt="Berry (mederwerker) op standplaats">
-            <img src="assets/images/personeel/DSC04424.avif" alt="Onze Crocs, werkschoenen">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04619.avif" alt="De standplaats in Ugchelen met een paarse tent, een fietser rijdt voorbij" />
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04621.avif" alt="Berry op de standplaats, tussen de planten">
+            <img loading="lazy" decoding="async" src="assets/images/personeel/DSC04424.avif" alt="Werkschoenen (Crocs) tussen afgesneden bladeren op de grond">
         </div>
     </section>
 
 
     <footer class="contact" id="contact">
-            <h2>Contact</h2>
+        <h2>Contact</h2>
 
-            <h3>Kom bij ons langs!</h3>
-            <p> Ugchelseweg 50A,
-                7339BP Ugchelen</p>
-
-            <h3>Liever telefonisch contact?</h3>
-            <div class="phone">
-                <a href="tel:+31651388993">06 51 38 89 93</a>
-                <a href="mailto:info@meerdanbloemen.com">info@meerdanbloemen.com</a>
+        <div class="contact-info">
+            <div class="contact-blok">
+                <h3>Kom bij ons langs!</h3>
+                <address>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Ugchelseweg+50A+7339BP+Ugchelen" target="_blank" rel="noopener">Ugchelseweg 50A<br>7339 BP Ugchelen</a>
+                </address>
             </div>
 
-            <h3>Socials</h3>
-            <div class="socials">
-                <a href="https://www.instagram.com/meerdanbloemen/">
-                    <svg width="24px" height="24px" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg">
-                        <title>Instagram icon</title>
-                        <path
-                            d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z" />
-                    </svg>
-                </a>
-                <a href="https://www.instagram.com/meerdanbloemen/">
-                    <svg width="24px" height="24px" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg">
-                        <title>Facebook icon</title>
-                        <path
-                            d="M23.9981 11.9991C23.9981 5.37216 18.626 0 11.9991 0C5.37216 0 0 5.37216 0 11.9991C0 17.9882 4.38789 22.9522 10.1242 23.8524V15.4676H7.07758V11.9991H10.1242V9.35553C10.1242 6.34826 11.9156 4.68714 14.6564 4.68714C15.9692 4.68714 17.3424 4.92149 17.3424 4.92149V7.87439H15.8294C14.3388 7.87439 13.8739 8.79933 13.8739 9.74824V11.9991H17.2018L16.6698 15.4676H13.8739V23.8524C19.6103 22.9522 23.9981 17.9882 23.9981 11.9991Z" />
-                    </svg>
-                </a>
+            <div class="contact-blok">
+                <h3>Liever telefonisch contact?</h3>
+                <div class="phone">
+                    <a href="tel:+31651388993">06 51 38 89 93</a>
+                    <a href="mailto:info@meerdanbloemen.com">info@meerdanbloemen.com</a>
+                </div>
             </div>
+
+            <div class="contact-blok">
+                <h3>Socials</h3>
+                <div class="socials">
+                    <a href="https://www.instagram.com/meerdanbloemen/">
+                        <svg width="24px" height="24px" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg">
+                            <title>Instagram icon</title>
+                            <path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z" />
+                        </svg>
+                    </a>
+                    <a href="https://www.facebook.com/p/Meer-dan-Bloemen-100042176091907/">
+                        <svg width="24px" height="24px" viewBox="0 0 24 24" role="img" xmlns="http://www.w3.org/2000/svg">
+                            <title>Facebook icon</title>
+                            <path d="M23.9981 11.9991C23.9981 5.37216 18.626 0 11.9991 0C5.37216 0 0 5.37216 0 11.9991C0 17.9882 4.38789 22.9522 10.1242 23.8524V15.4676H7.07758V11.9991H10.1242V9.35553C10.1242 6.34826 11.9156 4.68714 14.6564 4.68714C15.9692 4.68714 17.3424 4.92149 17.3424 4.92149V7.87439H15.8294C14.3388 7.87439 13.8739 8.79933 13.8739 9.74824V11.9991H17.2018L16.6698 15.4676H13.8739V23.8524C19.6103 22.9522 23.9981 17.9882 23.9981 11.9991Z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <iframe class="kaart" title="Kaart met de standplaats van Meer dan Bloemen, Ugchelseweg 50A in Ugchelen" src="https://www.google.com/maps?q=Ugchelseweg+50A,+7339BP+Ugchelen&amp;z=16&amp;hl=nl&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </footer>
 
-    <div class="background-flowers">
-        <img class="flower flower1" src="chat-bloem.png" alt="">
-        <img class="flower flower2" src="chat-bloem.png" alt="">
-        <img class="flower flower3" src="chat-bloem.png" alt="">
-        <img class="flower flower4" src="chat-bloem.png" alt="">
+    <div class="background-flowers" aria-hidden="true">
+        <img loading="lazy" decoding="async" class="flower flower1" src="/assets/images/achtergrond-bloem.avif" width="900" height="900" alt="">
+        <img loading="lazy" decoding="async" class="flower flower2" src="/assets/images/achtergrond-bloem.avif" width="900" height="900" alt="">
+        <img loading="lazy" decoding="async" class="flower flower3" src="/assets/images/achtergrond-bloem.avif" width="900" height="900" alt="">
+        <img loading="lazy" decoding="async" class="flower flower4" src="/assets/images/achtergrond-bloem.avif" width="900" height="900" alt="">
+        <img loading="lazy" decoding="async" class="flower flower5" src="/assets/images/achtergrond-bloem.avif" width="900" height="900" alt="">
+        <img loading="lazy" decoding="async" class="flower flower6" src="/assets/images/achtergrond-bloem.avif" width="900" height="900" alt="">
     </div>
-    <!-- <img class="background-5" src="chat-bloem.png" alt=""> -->
 
 
-    <script src="server.js"></script>
+    <script>
+        // Openingsstatus in het hoofdblok. Pas hier dagen en tijden aan (0 = zondag ... 6 = zaterdag).
+        (function () {
+            var OPEN_DAYS = [4, 5, 6]; // donderdag t/m zaterdag
+            var HOURS = { open: "07:00", close: "18:00" };
+            var el = document.getElementById("open-status");
+            if (!el) return;
+
+            // huidige dag en tijd in Nederland, ongeacht de tijdzone van de bezoeker
+            var parts = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Amsterdam", weekday: "short", hour: "2-digit", minute: "2-digit", hour12: false }).formatToParts(new Date());
+            var get = function (t) { return parts.filter(function (p) { return p.type === t; })[0].value; };
+            var day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(get("weekday"));
+            var minutes = (parseInt(get("hour"), 10) % 24) * 60 + parseInt(get("minute"), 10);
+            var toMin = function (s) { var a = s.split(":"); return parseInt(a[0], 10) * 60 + parseInt(a[1], 10); };
+
+            var isOpenDay = OPEN_DAYS.indexOf(day) !== -1;
+            var open = isOpenDay && minutes >= toMin(HOURS.open) && minutes < toMin(HOURS.close);
+            var text;
+
+            if (open) {
+                text = "Geopend";
+            } else if (isOpenDay && minutes < toMin(HOURS.open)) {
+                text = "Gesloten, vandaag open vanaf " + HOURS.open.replace(/^0/, "");
+            } else {
+                // eerstvolgende openingsdag
+                var names = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
+                for (var i = 1; i <= 7; i++) {
+                    var d = (day + i) % 7;
+                    if (OPEN_DAYS.indexOf(d) !== -1) { text = "Gesloten, " + (i === 1 ? "morgen" : names[d]) + " weer open"; break; }
+                }
+            }
+
+            el.classList.toggle("is-open", open);
+            el.textContent = text;
+        })();
+    </script>
+    <script src="/lightbox.js" defer></script>
 </body>
 
 </html>
