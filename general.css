@@ -18,7 +18,7 @@ nav {
     z-index: 2;
 
     ul {
-        padding: var(--xs) 2rem;
+        padding: .75rem 2rem;
         background-color: var(--accent-color-one);
         border-radius: var(--border-radius);
 
@@ -51,7 +51,7 @@ nav {
             &::before {
                 content: "";
                 position: absolute;
-                inset: -.25em -.6em;
+                inset: -.2em -.6em;
                 z-index: -1;
                 border: 1px solid transparent;
                 border-radius: .5em;
@@ -73,8 +73,8 @@ nav {
         li.has-submenu {
             position: relative;
             /* hit-area tot onderrand balk, zonder layout te veranderen */
-            padding-block: .5rem;
-            margin-block: -.5rem;
+            padding-block: .75rem;
+            margin-block: -.75rem;
 
             >ul.submenu {
                 display: none;
