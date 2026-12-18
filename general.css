@@ -31,18 +31,41 @@ nav {
 
             a {
                 color: var(--background-colour);
-                /* ruimte voor de hover-rand reserveren, tegengewicht met negatieve marge: menu verspringt niet */
-                border: 1px solid transparent;
-                border-radius: .5em;
-                padding: .25em .6em;
-                margin: calc(-.25em - 1px) calc(-.6em - 1px);
             }
 
-            /* de globale a:hover zet padding en rand; hier houden we die gelijk aan de normale stand, zodat niets verspringt */
             a:hover {
                 color: var(--accent-color-one);
-                padding: .25em .6em;
-                border: 1px solid var(--accent-color-one);
+            }
+        }
+
+        /* hoofdmenu: de hover-pil is een los laagje achter de tekst (::before). Dat verandert niets aan
+           de indeling (geen padding of negatieve marge), dus de tekst verspringt niet en de ruimte links
+           en rechts is bij elk item gelijk, in elke browser. */
+        &:not(.submenu) >li >a {
+            position: relative;
+            isolation: isolate;
+            padding: 0;
+            margin: 0;
+            border: 0;
+
+            &::before {
+                content: "";
+                position: absolute;
+                inset: -.25em -.6em;
+                z-index: -1;
+                border: 1px solid transparent;
+                border-radius: .5em;
+            }
+
+            &:hover {
+                padding: 0;
+                border: 0;
+                background: none;
+            }
+
+            &:hover::before {
+                background-color: var(--background-colour);
+                border-color: var(--accent-color-one);
             }
         }
 
@@ -78,6 +101,9 @@ nav {
                         display: block;
                         margin: 0;
                         padding: .35em .5em;
+                        /* rand altijd aanwezig, zodat hover niet verspringt */
+                        border: 1px solid transparent;
+                        border-radius: .5em;
                     }
                 }
             }
