@@ -34,12 +34,15 @@ nav {
                 /* ruimte voor de hover-rand reserveren, tegengewicht met negatieve marge: menu verspringt niet */
                 border: 1px solid transparent;
                 border-radius: .5em;
-                padding: .25em;
-                margin: calc(-.25em - 1px);
+                padding: .25em .6em;
+                margin: calc(-.25em - 1px) calc(-.6em - 1px);
             }
 
+            /* de globale a:hover zet padding en rand; hier houden we die gelijk aan de normale stand, zodat niets verspringt */
             a:hover {
                 color: var(--accent-color-one);
+                padding: .25em .6em;
+                border: 1px solid var(--accent-color-one);
             }
         }
 
